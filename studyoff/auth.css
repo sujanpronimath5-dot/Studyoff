@@ -36,34 +36,6 @@
   margin-bottom: 2rem;
 }
 
-.auth-tabs {
-  display: flex;
-  background: rgba(255,255,255,0.03);
-  border-radius: 0.75rem;
-  padding: 0.25rem;
-  margin-bottom: 2rem;
-  border: 1px solid rgba(255,255,255,0.05);
-}
-
-.auth-tab {
-  flex: 1;
-  padding: 0.625rem 1rem;
-  border: none;
-  background: none;
-  color: rgba(255,255,255,0.4);
-  font-family: inherit;
-  font-size: 0.875rem;
-  font-weight: 500;
-  cursor: pointer;
-  border-radius: 0.5rem;
-  transition: all 0.3s;
-}
-
-.auth-tab.active {
-  background: linear-gradient(135deg, rgba(0,212,255,0.15), rgba(139,92,246,0.15));
-  color: #fff;
-}
-
 .auth-form {
   text-align: left;
 }
